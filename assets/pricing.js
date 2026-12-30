@@ -1,6 +1,6 @@
 /*
  * Luderbein Preisliste / Kalkulator
- * V1.8 – Preiswechsel Januar 2027
+ * V1.9 – Stand Dezember 2026
  * Kleinunternehmer gem. §19 UStG – keine MwSt. ausgewiesen
  *
  * Aktiv: Schiefer + Metall
@@ -8,8 +8,8 @@
 
 window.LUDERBEIN_PRICING = {
   meta: {
-    version: "1.8",
-    updated: "01/2027",
+    version: "1.9",
+    updated: "12/2026",
     note: "Schiefer + Metall aktiv. Weitere Materialien folgen."
   },
 
@@ -38,12 +38,12 @@ window.LUDERBEIN_PRICING = {
           formats: [
             { id: "jl7-10x10", label: "10 × 10 cm (eckig)", price: 14.95 },
             { id: "jl7-10r",   label: "10 cm rund",         price: 14.95 },
-            { id: "jl7-20x20", label: "20 × 20 cm (eckig)", price: Date.now() >= Date.parse("2027-01-01T00:00:00+01:00") ? 49.95 : 19.95 },
+            { id: "jl7-20x20", label: "20 × 20 cm (eckig)", price: 49.95 },
             { id: "jl7-20r",   label: "20 cm rund",         price: 19.95 },
-            { id: "jl7-25x25", label: "25 × 25 cm (eckig)", price: Date.now() >= Date.parse("2027-01-01T00:00:00+01:00") ? 59.95 : 19.95 },
+            { id: "jl7-25x25", label: "25 × 25 cm (eckig)", price: 59.95 },
             { id: "jl7-30r",   label: "30 cm rund",         price: 34.95 },
             { id: "jl7-38x13", label: "38 × 13 cm (Langtafel)", price: 39.95 },
-            { id: "jl7-45x30", label: "45 × 30 cm",             price: Date.now() >= Date.parse("2027-01-01T00:00:00+01:00") ? 99.95 : 49.95 }
+            { id: "jl7-45x30", label: "45 × 30 cm",             price: 99.95 }
           ]
         },
 
