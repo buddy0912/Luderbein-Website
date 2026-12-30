@@ -278,9 +278,10 @@ DATEI: tools/schwibbogen-konfigurator/index.html
     const productData = hasProduct ? PRODUCTS[productKey] : null;
     const PRODUCT_NAME = hasProduct ? productData.title : "Epidemic Scorn Schwibbogen";
 
+    const standardPrice = 59.95;
     const SIZE_CONFIG = {
-      standard: { label: "Standard", basePrice: 59.95 },
-      groesser: { label: "Größer (+30 €)", basePrice: 80.95 }
+      standard: { label: "Standard", basePrice: standardPrice },
+      groesser: { label: "Größer (+30 €)", basePrice: standardPrice + 30 }
     };
 
     const upgrades = [
@@ -289,7 +290,7 @@ DATEI: tools/schwibbogen-konfigurator/index.html
       { id: "giftset", label: "Geschenkset (Hundemarke Halskette + 4x Schiefer Untersetzer)", price: 20 },
       {
         id: "shipping",
-        label: "Porto & Versand",
+        label: "Schwibbogenversand",
         price: 7.95,
         displayPriceText: "ab 7,95 €"
       }

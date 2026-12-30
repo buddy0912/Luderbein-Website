@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.6",
-    "updated": "01/2026",
+    "version": "1.10",
+    "updated": "12/2026",
     "note": "Schiefer aktiv (App-MVP). Weitere Materialien folgen.",
     "vat": "Kleinunternehmer gem. §19 UStG – keine MwSt. ausgewiesen"
   },
@@ -9,7 +9,7 @@
     "enabled": true,
     "basePrice": 6.95,
     "minOrderForShipping": 29.95,
-    "freeShippingFrom": 80.0
+    "freeShippingFrom": 80
   },
   "categories": {
     "schiefer": {
@@ -21,36 +21,127 @@
           "label": "Fotogravur",
           "note": "inkl. Fotoaufbereitung, Gravur & Versiegelung.",
           "formats": [
-            { "id": "jl7-10x10", "label": "10 × 10 cm (eckig)", "price": 14.95 },
-            { "id": "jl7-10r", "label": "10 cm rund", "price": 14.95 },
-            { "id": "jl7-20x20", "label": "20 × 20 cm (eckig)", "price": 19.95 },
-            { "id": "jl7-20r", "label": "20 cm rund", "price": 19.95 },
-            { "id": "jl7-25x25", "label": "25 × 25 cm (eckig)", "price": 29.95 },
-            { "id": "jl7-30r", "label": "30 cm rund", "price": 34.95 },
-            { "id": "jl7-38x13", "label": "38 × 13 cm (Langtafel)", "price": 39.95 },
-            { "id": "jl7-45x30", "label": "45 × 30 cm", "price": 49.95 }
+            {
+              "id": "jl7-10x10",
+              "label": "10 × 10 cm (eckig)",
+              "price": 14.95
+            },
+            {
+              "id": "jl7-10r",
+              "label": "10 cm rund",
+              "price": 14.95
+            },
+            {
+              "id": "jl7-20x20",
+              "label": "20 × 20 cm (eckig)",
+              "price": 49.95
+            },
+            {
+              "id": "jl7-20r",
+              "label": "20 cm rund",
+              "price": 19.95
+            },
+            {
+              "id": "jl7-25x25",
+              "label": "25 × 25 cm (eckig)",
+              "price": 59.95
+            },
+            {
+              "id": "jl7-30r",
+              "label": "30 cm rund",
+              "price": 34.95
+            },
+            {
+              "id": "jl7-38x13",
+              "label": "38 × 13 cm (Langtafel)",
+              "price": 39.95
+            },
+            {
+              "id": "jl7-45x30",
+              "label": "45 × 30 cm",
+              "price": 99.95
+            }
           ]
         },
         "gedenktafel": {
           "label": "Gedenktafel / Memorial",
           "note": "Bild, Spruch, Name, Daten, optional Symbol oder Widmung.",
           "formats": [
-            { "id": "ged-10x10", "label": "10 × 10 cm (Quadratisch)", "price": 19.95 }
+            {
+              "id": "ged-10x10",
+              "label": "10 × 10 cm (Quadratisch)",
+              "price": 19.95
+            }
           ]
         },
         "textsymbol": {
           "label": "Text / Symbol",
           "note": "Koordinaten, Widmung, kurzer Spruch, kleines Icon – clean & schnell.",
           "formats": [
-            { "id": "txt-10x10", "label": "10 × 10 cm", "price": 9.95 }
+            {
+              "id": "txt-10x10",
+              "label": "10 × 10 cm",
+              "price": 9.95
+            },
+            {
+              "id": "txt-10r",
+              "label": "10 cm rund",
+              "price": 9.95
+            },
+            {
+              "id": "txt-20x20",
+              "label": "20 × 20 cm",
+              "price": 9.95
+            },
+            {
+              "id": "txt-20r",
+              "label": "20 cm rund",
+              "price": 9.95
+            },
+            {
+              "id": "txt-25x25",
+              "label": "25 × 25 cm",
+              "price": 14.95
+            },
+            {
+              "id": "txt-30r",
+              "label": "30 cm rund",
+              "price": 17.95
+            },
+            {
+              "id": "txt-38x13",
+              "label": "38 × 13 cm (Langtafel)",
+              "price": 19.95
+            },
+            {
+              "id": "txt-45x30",
+              "label": "45 × 30 cm",
+              "price": 24.95
+            }
           ]
         }
       },
       "upgrades": {
-        "widmung": { "label": "Signatur / Widmung", "type": "one_time", "price": 4.95 },
-        "standfuss_std": { "label": "3D-Standfuß (schwarz)", "type": "one_time", "price": 9.95 },
-        "wandhalter": { "label": "Wandhalterung", "type": "one_time", "price": 6.95 },
-        "express": { "label": "Express (3 Werktage)", "type": "one_time", "price": 19.95 }
+        "widmung": {
+          "label": "Signatur / Widmung",
+          "type": "one_time",
+          "price": 4.95
+        },
+        "standfuss_std": {
+          "label": "3D-Standfuß (schwarz)",
+          "type": "one_time",
+          "price": 9.95
+        },
+        "wandhalter": {
+          "label": "Wandhalterung",
+          "type": "one_time",
+          "price": 6.95
+        },
+        "express": {
+          "label": "Express (3 Werktage)",
+          "type": "one_time",
+          "price": 19.95
+        }
       }
     }
   }

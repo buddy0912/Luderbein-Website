@@ -1,6 +1,6 @@
 /*
  * Luderbein Preisliste / Kalkulator
- * V1.9 – Stand Dezember 2026
+ * V1.10 – Stand Dezember 2026
  * Kleinunternehmer gem. §19 UStG – keine MwSt. ausgewiesen
  *
  * Aktiv: Schiefer + Metall
@@ -8,7 +8,7 @@
 
 window.LUDERBEIN_PRICING = {
   meta: {
-    version: "1.9",
+    version: "1.10",
     updated: "12/2026",
     note: "Schiefer + Metall aktiv. Weitere Materialien folgen."
   },
@@ -59,8 +59,8 @@ window.LUDERBEIN_PRICING = {
           label: "Text / Symbol",
           note: "Koordinaten, Widmung, kurzer Spruch, kleines Icon – clean & schnell.",
           formats: [
-            { id: "txt-10x10", label: "10 × 10 cm", price: 7.95 },
-            { id: "txt-10r",   label: "10 cm rund", price: 7.95 },
+            { id: "txt-10x10", label: "10 × 10 cm", price: 9.95 },
+            { id: "txt-10r",   label: "10 cm rund", price: 9.95 },
             { id: "txt-20x20", label: "20 × 20 cm", price: 9.95 },
             { id: "txt-20r",   label: "20 cm rund", price: 9.95 },
             { id: "txt-25x25", label: "25 × 25 cm", price: 14.95 },
